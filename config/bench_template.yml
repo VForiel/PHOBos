@@ -7,17 +7,40 @@ cred3:
   dark_shm_path: /dev/shm/cred3_dark.im.shm
   img_shm_path: /dev/shm/cred1.im.shm
   output_centers:
-  - - 356
+  - - 336
+    - 334
+  - - 335
+    - 303
+  - - 333
     - 271
-  - - 357
-    - 256
-  - - 357
+  - - 332
     - 240
-  - - 357
-    - 225
+  - - 331
+    - 209
   output_sizes: 7
   semid: 0
   use_dark: true
+  output_rectangles:
+  - - 0
+    - 325
+    - 640
+    - 342
+  - - 0
+    - 296
+    - 640
+    - 312
+  - - 0
+    - 262
+    - 640
+    - 278
+  - - 0
+    - 232
+    - 640
+    - 248
+  - - 0
+    - 202
+    - 640
+    - 218    
 dm:
   config_path: ./config/DM/DM_config.json
   piston_range:
