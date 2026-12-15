@@ -348,12 +348,12 @@ def control_config(args):
         print("📝 Configuration will use fixed USB ports (udev rules):")
         print("   - Newport:     /dev/ttyUSBnewport")
         print("   - Zaber:       /dev/ttyUSBzaber")
-        print("   - Filter Wheel: /dev/ttyUSBthorlabs")
+        print("   - Filter Wheel: /dev/ttyUSBFilterWheel")
         
         # Fixed ports based on udev rules
         newport_port = "/dev/ttyUSBnewport"
         zaber_port = "/dev/ttyUSBzaber"
-        filter_port = "/dev/ttyUSBthorlabs"
+        filter_port = "/dev/ttyUSBFilterWheel"
         
         # Create configuration structure
         config = {
